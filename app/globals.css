@@ -1,0 +1,21 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --swipe-yellow: #F8E200;
+  --swipe-red: #E21D1D;
+}
+
+html, body {
+  height: 100%;
+}
+
+body {
+  background: #fafafa;
+  color: #111;
+}
+
+::-webkit-scrollbar { width: 10px; height: 10px; }
+::-webkit-scrollbar-thumb { background: #d8d8d8; border-radius: 999px; }
+::-webkit-scrollbar-track { background: transparent; }
